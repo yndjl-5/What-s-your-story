@@ -1,0 +1,4 @@
+# Keep locally supplied recordings out of source control.
+/MyApp/Audio/
+*.mp3
+*.m4a
